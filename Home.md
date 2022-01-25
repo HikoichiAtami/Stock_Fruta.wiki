@@ -1,0 +1,1 @@
+Este proyecto utiliza una Base de Datos local SQlite, la aplicacion esta codificada en Python con Flask y SQLAlchemy para mostrar paginas web segun lo necesitado. Actualmente la aplicacion permite ingresar, eliminar y modificar datos de la BD asi como un sistema de logeo y proteccion de las diferentes paginas las cuales solo seran accesibles luego de iniciar sesion
